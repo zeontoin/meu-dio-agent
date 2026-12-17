@@ -74,7 +74,8 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
+<img width="1043" height="683" alt="image" src="https://github.com/user-attachments/assets/8004d631-cc17-447e-a804-298cef9c06c1" />
+
 
 ### Configure
 
