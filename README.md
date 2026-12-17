@@ -58,6 +58,8 @@ Objetivo: concluir em [4 semanas].
 Meu nível: [iniciante, intermediário ou avançado].
 Tempo: [1 hora por dia, de segunda a sexta].
 ```
+<img width="1077" height="685" alt="image" src="https://github.com/user-attachments/assets/35a0011f-453b-4521-b9f7-75976b9b8cda" />
+
 
 ## Bônus: seu próximo passo
 
