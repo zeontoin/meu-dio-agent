@@ -23,8 +23,7 @@ Se ele se apresentar como DIO Agent, está tudo certo.
 
 ## 2. Estudar
 
-<img width="1131" height="684" alt="image" src="https://github.com/user-attachments/assets/6403539a-90b6-47a5-870f-b2ffbf6bbcd2" />
-
+Troque o conceito pelo que você quer entender:
 
 ```
 Me explica o que é uma skill de um agente de IA.
@@ -33,8 +32,20 @@ Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
 
 ## 3. Praticar
 
-<img width="1091" height="718" alt="image" src="https://github.com/user-attachments/assets/16f80c3b-d434-46c3-9600-74d203dd9679" />
+Use um desafio em que você travou ou este exemplo:
 
+```
+Estou travado em um Desafio de Código da DIO.
+O desafio pede a soma de todos os números de 1 até N.
+Meu código imprime só o último número, não a soma:
+let n = parseInt(gets());
+let soma = 0;
+for (let i = 1; i <= n; i++) {
+  soma = i;
+}
+print(soma);
+Me ajuda a destravar sem dar a resposta pronta.
+```
 
 ## 4. Planejar
 
@@ -63,20 +74,18 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-<img width="1043" height="683" alt="image" src="https://github.com/user-attachments/assets/8004d631-cc17-447e-a804-298cef9c06c1" />
-
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1043" height="683" alt="image" src="https://github.com/user-attachments/assets/8004d631-cc17-447e-a804-298cef9c06c1" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1131" height="684" alt="image" src="https://github.com/user-attachments/assets/6403539a-90b6-47a5-870f-b2ffbf6bbcd2" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1091" height="718" alt="image" src="https://github.com/user-attachments/assets/16f80c3b-d434-46c3-9600-74d203dd9679" />
 
 ### Planejar
 
