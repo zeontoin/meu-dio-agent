@@ -33,20 +33,8 @@ Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
 
 ## 3. Praticar
 
-Use um desafio em que você travou ou este exemplo:
+<img width="1091" height="718" alt="image" src="https://github.com/user-attachments/assets/16f80c3b-d434-46c3-9600-74d203dd9679" />
 
-```
-Estou travado em um Desafio de Código da DIO.
-O desafio pede a soma de todos os números de 1 até N.
-Meu código imprime só o último número, não a soma:
-let n = parseInt(gets());
-let soma = 0;
-for (let i = 1; i <= n; i++) {
-  soma = i;
-}
-print(soma);
-Me ajuda a destravar sem dar a resposta pronta.
-```
 
 ## 4. Planejar
 
