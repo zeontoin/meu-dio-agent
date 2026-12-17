@@ -23,7 +23,8 @@ Se ele se apresentar como DIO Agent, está tudo certo.
 
 ## 2. Estudar
 
-Troque o conceito pelo que você quer entender:
+<img width="1131" height="684" alt="image" src="https://github.com/user-attachments/assets/6403539a-90b6-47a5-870f-b2ffbf6bbcd2" />
+
 
 ```
 Me explica o que é uma skill de um agente de IA.
