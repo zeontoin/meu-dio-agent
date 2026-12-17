@@ -95,4 +95,4 @@ _Cole o print do seu plano de estudos._
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Não tenho muita experiência, então achei o desafio meio difícil, e fui me orientando com a ajuda da IA. Aprendi a usar o DIO Agent, a salvar, a abrir as skills e a mexer mais nele. Pretendo usar de novo para treinar em projetos e nos cursos que eu precisar, para aprender a usar cada vez mais.
